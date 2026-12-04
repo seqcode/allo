@@ -9,6 +9,7 @@ import os
 import contextlib, io
 import logging
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
+os.environ["TF_ENABLE_ONEDNN_OPTS"] = "0"  #turns off the oneDNN message
 import tensorflow as tf
 from tensorflow import keras
 from tensorflow.keras.models import load_model, Model

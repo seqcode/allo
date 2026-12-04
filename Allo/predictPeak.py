@@ -8,6 +8,7 @@ absl.logging.set_verbosity(absl.logging.ERROR)
 import contextlib, io
 import logging
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
+os.environ["TF_ENABLE_ONEDNN_OPTS"] = "0"  #turns off the oneDNN message
 import tensorflow as tf
 tf.get_logger().setLevel(logging.ERROR)
 from tensorflow import keras

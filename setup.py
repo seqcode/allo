@@ -11,9 +11,11 @@ setup(
     packages=['Allo'],
     python_requires='>=3.10',
     scripts=['Allo/allo'],
-    url='https://github.com/seqcode/allo/archive/refs/tags/1.2.0.tar.gz',
+    url='https://github.com/seqcode/allo',
     license='LICENSE.txt',
     description='A multi-mapped read rescue strategy for gene regulatory data',
+    long_description=open('README.md', encoding='utf-8').read(),
+    long_description_content_type='text/markdown',
     include_package_data=True,
     install_requires=[
         'numpy',

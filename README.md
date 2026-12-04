@@ -6,6 +6,10 @@ A multi-mapped read rescue strategy for gene regulatory analyses.
 
 
 ### Releases
+**v2.0.0**
+
+Updated probabilistic assignment, improving the accuracy of multi-mapped read allocation. The `--readcount` mode is most affected, so results may differ from v1.x.
+
 **v1.2.0**
 
 The CNNs were retrained using Tensorflow 2.17 to allow for compatibility with pip installations.

@@ -146,8 +146,7 @@ def getArray(read, winSize, genLand, spliceD):
 
 #Pick which alignment of a multi-mapped read to keep, with probability proportional to percs.
 #The random number comes from hashing the user's seed together with the read name, so every
-#read gets its own number, but the result for a read never depends on processing order or
-#on how many processes (-p) are used. (hashlib is deterministic, unlike Python's hash().)
+#read gets its own number
 def pickRead(name, percs, seed):
     h = hashlib.blake2b((str(seed) + ":" + name).encode(), digest_size=8).digest()
     u = int.from_bytes(h, "big") / 2.0**64     #uniform number in [0,1)
